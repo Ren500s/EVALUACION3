@@ -1,0 +1,10 @@
+
+2026-07-06 17:53:26,482 - INFO - Paciente: Maria Gonzalez | Diagnóstico: Neumonia grave | Urgencia: Alta | Decisión: Asignar cama UCI | Tiempo: 0.0002 segundos
+2026-07-06 17:53:26,483 - INFO - Paciente: Pedro Soto | Diagnóstico: Fractura menor | Urgencia: Baja | Decisión: Asignar cama hospitalaria general | Tiempo: 0.0002 segundos
+2026-07-06 17:53:26,483 - INFO - Paciente: Carlos Rojas | Diagnóstico: Infarto agudo | Urgencia: Alta | Decisión: Lista de espera UCI | Tiempo: 0.0001 segundos
+2026-07-06 17:54:15,117 - INFO - Paciente: Maria Gonzalez | Diagnóstico: Neumonia grave | Urgencia: Alta | Decisión: Asignar cama UCI | Tiempo: 0.0003 segundos
+2026-07-06 17:54:15,118 - INFO - Paciente: Pedro Soto | Diagnóstico: Fractura menor | Urgencia: Baja | Decisión: Asignar cama hospitalaria general | Tiempo: 0.0002 segundos
+2026-07-06 17:54:15,119 - INFO - Paciente: Carlos Rojas | Diagnóstico: Infarto agudo | Urgencia: Alta | Decisión: Lista de espera UCI | Tiempo: 0.0001 segundos
+2026-07-06 17:57:10,262 - INFO - Paciente: Maria Gonzalez | Diagnóstico: Neumonia grave | Urgencia: Alta | Decisión: Asignar cama UCI | Tiempo: 0.0002 segundos
+2026-07-06 17:57:10,263 - INFO - Paciente: Pedro Soto | Diagnóstico: Fractura menor | Urgencia: Baja | Decisión: Asignar cama hospitalaria general | Tiempo: 0.0001 segundos
+2026-07-06 17:57:10,264 - INFO - Paciente: Carlos Rojas | Diagnóstico: Infarto agudo | Urgencia: Alta | Decisión: Lista de espera UCI | Tiempo: 0.0001 segundos
